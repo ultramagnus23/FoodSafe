@@ -126,6 +126,11 @@ class DiseaseBurdenEstimator:
             return None
 
         values = np.array([float(r["raw_value_ppb"]) for r in records if r["raw_value_ppb"]])
+        if values.size == 0:
+            # Every record for this combo has a NULL/zero raw_value_ppb, so there is
+            # nothing to estimate from. Previously this reached np.percentile() on an
+            # empty array and raised IndexError, which aborted the whole daily batch.
+            return None
         state = records[0]["state"]
         mean_ppb = float(np.mean(values))
 
@@ -133,7 +138,7 @@ class DiseaseBurdenEstimator:
             contamination_ppb=mean_ppb, commodity_id=commodity_id, state=state, consumer_type="mean"
         )
         exposure_p95 = self.exposure.estimate(
-            contamination_ppb=float(np.percentile(values, 95)) if n > 1 else mean_ppb,
+            contamination_ppb=float(np.percentile(values, 95)) if values.size > 1 else mean_ppb,
             commodity_id=commodity_id, state=state, consumer_type="p95",
         )
 
@@ -244,13 +249,25 @@ class DiseaseBurdenEstimator:
 
         n_estimates = 0
         n_alerts = 0
+        n_errors = 0
         with conn.cursor() as cur:
             for combo in combos:
                 district_id = combo["district_id"]
                 commodity_id = combo["commodity_id"]
                 contaminant_id = combo["contaminant_id"]
                 for drp in drp_by_contaminant.get(contaminant_id, []):
-                    result = self.estimate(district_id, commodity_id, contaminant_id, drp)
+                    try:
+                        result = self.estimate(district_id, commodity_id, contaminant_id, drp)
+                    except Exception:
+                        # One bad combo must not discard every other district's estimate.
+                        # Counted and re-surfaced via the exit code in main() so the
+                        # ingest-failure alert still fires.
+                        n_errors += 1
+                        logger.exception(
+                            "Disease burden estimate failed (district=%s commodity=%s contaminant=%s)",
+                            district_id, commodity_id, contaminant_id,
+                        )
+                        continue
                     if result is None:
                         continue
                     self._upsert_estimate(cur, district_id, commodity_id, contaminant_id, drp, result)
@@ -258,7 +275,7 @@ class DiseaseBurdenEstimator:
                     if self._maybe_alert(cur, district_id, commodity_id, contaminant_id, drp, result):
                         n_alerts += 1
         conn.commit()
-        summary = {"combos_checked": len(combos), "estimates_written": n_estimates, "alerts_written": n_alerts}
+        summary = {"combos_checked": len(combos), "estimates_written": n_estimates, "alerts_written": n_alerts, "errors": n_errors}
         logger.info("Disease burden compute_all complete: %s", summary)
         return summary
 
@@ -350,6 +367,10 @@ def main():
     print("\n=== DISEASE BURDEN SUMMARY ===")
     for k, v in summary.items():
         print(f"  {k}: {v}")
+    if summary.get("errors"):
+        # Estimates for every healthy combo were already committed; a non-zero exit
+        # keeps the scheduled-ingest alert (scripts/ingest_alert.py) firing.
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
