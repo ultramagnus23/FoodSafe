@@ -42,6 +42,11 @@ from models.dietary_exposure import DietaryExposureEstimator
 logger = logging.getLogger("foodsafe.models.disease_burden")
 
 CONF_MIN = 0.75
+# Minimum number of *measured* concentrations (raw_value_ppb > 0) per
+# district x commodity x contaminant. Records with no measurement (news
+# reports, FoSCoS recall notices, openFDA recalls whose reason text carries
+# no number) are stored with raw_value_ppb = 0 or NULL and are not exposure
+# data, so they never count toward this minimum.
 MIN_RECORDS = 3
 MC_SAMPLES = 1000
 SLOPE_FACTOR_UNCERTAINTY = 0.30  # +/-30% per IARC
@@ -69,6 +74,7 @@ class DiseaseBurdenEstimator:
         self._owns_conn = conn is None
         self.exposure = DietaryExposureEstimator(conn=conn)
         self._dose_response_cache: Optional[list[dict]] = None
+        self.last_skip_reason: Optional[str] = None
 
     def _get_conn(self):
         if self._conn is None:
@@ -108,6 +114,7 @@ class DiseaseBurdenEstimator:
                 JOIN districts d ON d.id = er.district_id
                 WHERE er.district_id = %s AND er.commodity_id = %s AND er.contaminant_id = %s
                   AND er.confidence_score >= %s AND er.is_duplicate = FALSE
+                  AND er.raw_value_ppb > 0
                 """,
                 (district_id, commodity_id, contaminant_id, CONF_MIN),
             )
@@ -121,12 +128,20 @@ class DiseaseBurdenEstimator:
         self, district_id: int, commodity_id: int, contaminant_id: int, dose_response_row: dict
     ) -> Optional[BurdenResult]:
         records = self._load_records(district_id, commodity_id, contaminant_id)
-        n = len(records)
+        # Count measured values, not rows: before 2026-12 this used len(records)
+        # as n while building `values` from non-zero rows only, so a combo made
+        # of >= 3 unmeasured rows (local_news writes raw_value_ppb = 0.0) gave an
+        # empty array and np.percentile raised IndexError, aborting compute_all
+        # on every scheduled run from 2026-10-06.
+        measured = [r for r in records if r["raw_value_ppb"] is not None and float(r["raw_value_ppb"]) > 0]
+        values = np.array([float(r["raw_value_ppb"]) for r in measured])
+        n = len(values)
+        self.last_skip_reason = None
         if n < MIN_RECORDS:
+            self.last_skip_reason = "too_few_measured_values"
             return None
 
-        values = np.array([float(r["raw_value_ppb"]) for r in records if r["raw_value_ppb"]])
-        state = records[0]["state"]
+        state = measured[0]["state"]
         mean_ppb = float(np.mean(values))
 
         exposure_mean = self.exposure.estimate(
@@ -137,12 +152,19 @@ class DiseaseBurdenEstimator:
             commodity_id=commodity_id, state=state, consumer_type="p95",
         )
 
+        if exposure_mean.daily_intake_ug_per_kg_bw is None:
+            # dietary_exposure returns None when icmr_consumption has no row for
+            # this commodity (state or national) — no intake, no burden.
+            self.last_skip_reason = "no_consumption_data"
+            return None
+
         model_type = dose_response_row["model_type"]
 
         if model_type == "linear_no_threshold":
             return self._linear_paf(values, exposure_mean, exposure_p95, dose_response_row, n)
         elif model_type in ("threshold", "hazard_quotient"):
             return self._threshold_hq(values, exposure_mean, exposure_p95, dose_response_row, n)
+        self.last_skip_reason = "unknown_model_type"
         return None
 
     def _linear_paf(self, values, exposure_mean, exposure_p95, drp, n) -> Optional[BurdenResult]:
@@ -232,10 +254,24 @@ class DiseaseBurdenEstimator:
                 FROM enforcement_records er
                 WHERE er.district_id IS NOT NULL
                   AND er.confidence_score >= %s AND er.is_duplicate = FALSE
+                  AND er.raw_value_ppb > 0
                 """,
                 (CONF_MIN,),
             )
             combos = [dict(r) for r in cur.fetchall()]
+            # How much district-tagged data exists without a measurement: these
+            # rows reach the map but can't feed an exposure estimate.
+            cur.execute(
+                """
+                SELECT COUNT(*) FILTER (WHERE er.raw_value_ppb > 0)                       AS measured,
+                       COUNT(*) FILTER (WHERE er.raw_value_ppb IS NULL OR er.raw_value_ppb <= 0) AS unmeasured
+                FROM enforcement_records er
+                WHERE er.district_id IS NOT NULL
+                  AND er.confidence_score >= %s AND er.is_duplicate = FALSE
+                """,
+                (CONF_MIN,),
+            )
+            counts = dict(cur.fetchone() or {})
 
         dose_response = self._load_dose_response()
         drp_by_contaminant = defaultdict(list)
@@ -244,21 +280,52 @@ class DiseaseBurdenEstimator:
 
         n_estimates = 0
         n_alerts = 0
+        skipped: dict[str, int] = defaultdict(int)
         with conn.cursor() as cur:
             for combo in combos:
                 district_id = combo["district_id"]
                 commodity_id = combo["commodity_id"]
                 contaminant_id = combo["contaminant_id"]
-                for drp in drp_by_contaminant.get(contaminant_id, []):
-                    result = self.estimate(district_id, commodity_id, contaminant_id, drp)
+                drps = drp_by_contaminant.get(contaminant_id, [])
+                if not drps:
+                    skipped["no_dose_response_for_contaminant"] += 1
+                    continue
+                for drp in drps:
+                    # One bad combo must not abort the whole run (and, run after
+                    # run, every estimate queued behind it).
+                    try:
+                        result = self.estimate(district_id, commodity_id, contaminant_id, drp)
+                    except Exception as e:  # noqa: BLE001
+                        logger.warning(
+                            "estimate failed for district=%s commodity=%s contaminant=%s icd10=%s: %s",
+                            district_id, commodity_id, contaminant_id, drp.get("disease_icd10"), e,
+                        )
+                        skipped["error"] += 1
+                        continue
                     if result is None:
+                        skipped[self.last_skip_reason or "no_result"] += 1
                         continue
                     self._upsert_estimate(cur, district_id, commodity_id, contaminant_id, drp, result)
                     n_estimates += 1
                     if self._maybe_alert(cur, district_id, commodity_id, contaminant_id, drp, result):
                         n_alerts += 1
         conn.commit()
-        summary = {"combos_checked": len(combos), "estimates_written": n_estimates, "alerts_written": n_alerts}
+        summary = {
+            "district_rows_measured": int(counts.get("measured") or 0),
+            "district_rows_unmeasured": int(counts.get("unmeasured") or 0),
+            "combos_checked": len(combos),
+            "estimates_written": n_estimates,
+            "alerts_written": n_alerts,
+            **{f"skipped_{k}": v for k, v in sorted(skipped.items())},
+        }
+        if n_estimates == 0:
+            # Not a crash, but not a working metric either: say why, so the run
+            # log and /admin show the missing input instead of a silent zero.
+            summary["note"] = (
+                "no estimates: the engine needs >= %d measured concentrations (raw_value_ppb > 0) "
+                "per district x commodity x contaminant, a dose_response_params row for the "
+                "contaminant and an icmr_consumption row for the commodity" % MIN_RECORDS
+            )
         logger.info("Disease burden compute_all complete: %s", summary)
         return summary
 

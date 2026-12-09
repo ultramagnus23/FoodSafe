@@ -341,6 +341,9 @@ async def benchmark(
                 FROM enforcement_records
                 WHERE district_id = $1 AND commodity_id = $2 AND contaminant_id = $3
                   AND confidence_score >= 0.75 AND is_duplicate = FALSE
+                  -- unmeasured rows (news reports, recall notices) carry 0;
+                  -- averaging them in reports a false "0 ppb"
+                  AND raw_value_ppb > 0
                 """,
                 district_id, commodity_id, contaminant_id,
             )
