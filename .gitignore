@@ -22,3 +22,6 @@ frontend/tsconfig.tsbuildinfo
 
 # portal data generated in CI by scripts/export_portal.py (never committed)
 site/data/live/
+
+# project-local development Postgres (scripts/local_db.py)
+.localdb/

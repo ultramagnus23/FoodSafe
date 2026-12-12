@@ -347,3 +347,17 @@ def test_global_run_reads_the_whole_list_while_stored_notifications_await_detail
     monkeypatch.setattr(R, "pg_connect", lambda: _Conn(known=[(1, True, True), (2, False, True)]))
     R.run_global(10)
     assert seen[1] == {1, 2}                                 # nothing pending: stop at known pages
+
+
+def test_the_current_api_names_findings_not_hazards():
+    """Observed 2026-12-12: product.hazards is gone; product.findings carries the same rows with the
+    category on findingCatalogue. Without this the daily ingest stored no hazards at all."""
+    finding = {
+        "name": "Aflatoxin B1  - mycotoxins", "analyticalResult": "5.5", "unit": "µg/kg - ppb",
+        "samplingDate": "25-05-2023 00:00:00", "maxPermittedLvlQuantities": "2",
+        "maxPermittedLvlUnit": "µg/kg - ppb", "findingCatalogue": {"findingType": "mycotoxins"},
+    }
+    detail = dict(DETAIL, product={k: v for k, v in DETAIL["product"].items() if k != "hazards"} | {"findings": [finding]})
+    (h,) = R.parse_notification(LISTED, detail)["hazards"]
+    assert h["hazard"] == "Aflatoxin B1" and h["hazard_category"] == "mycotoxins"
+    assert (h["result_value"], h["result_unit"], h["limit_value"], h["exceeds_limit"]) == (D("5.5"), "ug/kg", D("2"), True)

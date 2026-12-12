@@ -63,13 +63,8 @@ jobs:
           LIMIT: ${{ github.event.inputs.limit || '50' }}
         run: python -m pipeline.run_and_log openfda --limit "$LIMIT"
 
-      - name: Ingest AGMARKNET districts/commodities (data.gov.in)
-        id: agmarknet
-        env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
-          DATA_GOV_IN_KEY: ${{ secrets.DATA_GOV_IN_KEY }}
-        continue-on-error: true   # tangential reference data; don't fail the run
-        run: python -m pipeline.run_and_log agmarknet --limit 1000
+      # AGMARKNET (data.gov.in) refuses GitHub-hosted runners, so it no longer
+      # runs here: see .github/workflows/agmarknet-india.yml (self-hosted runner in India).
 
       - name: Scrape FoSCoS food recalls (headless browser)
         id: fssai_recall
@@ -247,6 +242,17 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         continue-on-error: true   # don't let a modelling error block ingestion
         run: python -m models.disease_burden compute_all
+
+      - name: Recompute disease scenarios from measured RASFF values (JECFA engine)
+        id: rasff_burden
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        continue-on-error: true   # derived scenarios; must not block notifications
+        # models/rasff_burden.py: exact measured RASFF results (India origin) ->
+        # models/burden_engine.py (aflatoxin cases/MOE, JECFA 2016 potency) and
+        # hazard quotients (lead, cadmium, ochratoxin A) -> rasff_burden_estimates
+        # (migration 027). Runs after rasff, rasff_global and health_profile.
+        run: python -m models.rasff_burden
 
       - name: Send pending alert-subscription notifications
         id: notifications
