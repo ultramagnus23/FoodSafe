@@ -1,6 +1,6 @@
 # Disease prediction engine: design
 
-Written 2026-12-12. Status of each part is stated where it is described. The engine
+Written 2026-12-12, updated 2026-12-13. Status of each part is stated where it is described. The engine
 is a risk-assessment chain, not a trained model, and this page says why.
 
 ## What it predicts
@@ -46,12 +46,57 @@ the inputs and the checks.
 | Scenarios from measured RASFF results | `models/rasff_burden.py` | Built; stored in `rasff_burden_estimates` |
 | Input to result over HTTP | `GET /v1/disease/estimate`, `GET /v1/disease/rasff-burden` | Built (this change) |
 | **State layer, plausibility bound, consistency check, sensitivity** | `models/burden_state.py` | **Built (this change)** |
+| **Occurrence layer: state forecast with calibrated intervals** | `models/state_forecast.py` | **Built (2026-12-13), fitted to real data, scored on earlier years** |
 | State inputs (HCES intake, state carrier share, occurrence review) | to load | Next |
 | Limit scenarios (cap at India, EU, Codex limit) | `models/burden_state.py` extension | Next |
 | Variance-based (Sobol) sensitivity | extension of `sensitivity()` | Later |
 | DALYs from cases (FERG weights) | new | Later |
 
-## How it is tested
+
+## Occurrence layer (built 2026-12-13)
+
+The dose-response layer needs "how contaminated is the food". The only real, state-by-year, pass/fail
+record is the Lok Sabha sampling series (`state_sampling_annual`, 539 rows, 2013-14 to 2025-26). The
+occurrence layer forecasts it.
+
+**Question.** For each state, what share of sampled food will be found non-conforming next fiscal year?
+
+**Model.** Last year's state rate pulled toward last year's national rate (`m` = prior strength), then a
+Beta-Binomial spread (`kappa`) for how much a state's rate moves between years. Both are chosen by
+maximum likelihood on earlier years only. A plain binomial interval would be wrong because it treats last
+year's noisy rate as the truth.
+
+**How it is tested.**
+
+1. Hand-worked arithmetic (`tests/test_state_forecast.py`): shrinkage endpoints, binomial interval against a
+   table, parameter choice on constructed data, no use of the target year, refusal when history is missing.
+2. Simulation (same file, synthetic and labelled so): the calibration check flags an over-confident
+   interval and recognises a calibrated one.
+3. Real data (`tests/test_state_forecast_real.py`, `data/state_sampling_snapshot.json`): rolling-origin
+   calibration. Each year from 2021-22 to 2025-26 is predicted from parameters fitted on earlier years
+   only, then compared with the Parliament figure. The thresholds were set before the first run.
+
+**Result on real data (149 state-years scored).**
+
+| Interval | Nominal | Outcome inside | 95% interval on that share | Mean width (rate) |
+|---|---|---|---|---|
+| Fitted model | 80% | 85% | 79% to 90% | 0.18 |
+| Fitted model | 50% | 60% | 52% to 68% | 0.10 |
+| Plain binomial | 80% | 11% | 7% to 18% | 0.02 |
+
+The fitted intervals are slightly conservative (they hold the outcome a little more often than claimed) and
+wide: about 18 points across at 80%. The point forecast sits close to each state's last observed rate, which
+agrees with `docs/BACKTEST_SAMPLING.md`: nothing beat persistence. What this layer adds is an honest
+interval, not a sharper guess.
+
+**What it is not.** A forecast of inspector-sampled non-conformity. It is not illness, not contamination of
+food as eaten, and a state's rate partly reflects how it enforces. It enters the dose-response layer only
+once a state-level concentration source exists, and then as a prior on occurrence, never as a dose.
+
+**Where the data is synthetic.** Nowhere in the product. The three simulation tests build artificial counts
+to check the arithmetic and the calibration code; they are labelled as such and assert nothing about India.
+
+## How the dose-response layer is tested
 
 1. **Replication.** From Liu & Wu's inputs the engine returns their published incidences
    exactly (`tests/test_burden_engine.py`).

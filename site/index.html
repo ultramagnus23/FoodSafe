@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FoodSafe India — open food-safety evidence</title>
+<title>FoodSafe India: open food-safety evidence</title>
 <meta name="description" content="India's food-safety rules compared with the EU, Codex and the US; what contamination found in Indian food means for health; country, state and nutrition data. Every number linked to its source.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232d5f63'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -192,7 +192,7 @@ footer { max-width: 1180px; margin: 0 auto; padding: 2rem 1.25rem 4rem; font-siz
   <nav class="sections" aria-label="Sections">
     <a href="#standards">Standards</a><a href="#health">Health</a><a href="#intake">Safe intake</a>
     <a href="#classify">Classify text</a><a href="#hazards">Hazards</a><a href="#countries">Countries</a>
-    <a href="#burden">Global burden</a><a href="#states">Indian states</a><a href="#nutrition">Nutrition</a>
+    <a href="#burden">Global burden</a><a href="#states">Indian states</a><a href="#engine">Engine</a><a href="#nutrition">Nutrition</a>
     <a href="#sources">Sources</a>
   </nav>
 </div></div>
@@ -317,6 +317,31 @@ footer { max-width: 1180px; margin: 0 auto; padding: 2rem 1.25rem 4rem; font-siz
     </table></div>
   </section>
 
+  <section id="engine" aria-labelledby="h-engine">
+    <h2 id="h-engine">Prediction engine: what works today, and what comes next</h2>
+    <p class="note">The engine predicts in two layers. Neither predicts that a particular person will fall ill, and no public table pairs contamination with illness, so nothing here is a trained disease model. The numbers below come from the same database as the rest of this page.</p>
+    <div class="cols">
+      <div><h3>Works today</h3><ul>
+        <li><strong>Dose-response layer.</strong> Contamination, diet and published cancer potency (JECFA 2016) give expected liver-cancer cases from aflatoxin, with a 95% interval and a margin of exposure. It reproduces Liu and Wu (2010) for India. Scenarios from measured EU RASFF results are stored; they are biased high and are scenarios, not counts of illness.</li>
+        <li><strong>Occurrence layer.</strong> Next year's share of sampled food found non-conforming, per state, with an 80% interval, fitted to the Parliament figures below and scored on earlier years.</li>
+        <li><strong>Checks.</strong> Hand-worked arithmetic, replication of a published result, a plausibility bound (attributable cases cannot exceed all cases), and interval calibration against what happened.</li>
+      </ul></div>
+      <div><h3>Comes next</h3><ul>
+        <li>State inputs: household consumption by state (HCES 2022-23), hepatitis B carrier share by state, and observed liver-cancer cases by state. The last one is needed before the plausibility bound can run.</li>
+        <li>An occurrence review of aflatoxin concentrations by food, to replace RASFF as the contamination input.</li>
+        <li>Scenarios that cap concentrations at India's, the EU's or Codex's limit; variance-based sensitivity; disability-adjusted life years.</li>
+        <li>A learned layer only once contamination and illness are recorded for the same places. That is a data gap, not a modelling choice.</li>
+      </ul></div>
+    </div>
+    <p class="note" id="en-counts"></p>
+    <h3>Forecast: share of sampled food found non-conforming</h3>
+    <p class="note" id="en-note">Loading…</p>
+    <div class="tw"><table class="wide">
+      <thead><tr><th>State / UT</th><th class="n">Last year</th><th class="n">Forecast</th><th>80% interval</th><th class="n">Weight on own history</th></tr></thead>
+      <tbody id="en-body"><tr><td colspan="5" class="empty">Loading…</td></tr></tbody>
+    </table></div>
+  </section>
+
   <section id="nutrition" aria-labelledby="h-nutrition">
     <h2 id="h-nutrition">Packaged food sold in India</h2>
     <p class="note">Products listed in Open Food Facts as sold in India: crowd-sourced label transcriptions, not lab analyses, and not a sample of what India eats. Nutri-Score and NOVA as Open Food Facts computes them; "high in" uses the UK front-of-pack thresholds per 100 g (India has no final scheme).</p>
@@ -345,8 +370,8 @@ const cache = {};
 const get = (n) => cache[n] || (cache[n] = fetch(D + n + ".json").then(r => { if (!r.ok) throw new Error(n + ": HTTP " + r.status); return r.json(); }));
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const fmt = (n, d = 0) => n == null ? "—" : Number(n).toLocaleString("en-IN", { maximumFractionDigits: d, minimumFractionDigits: 0 });
-const mg = (v) => v == null ? "—" : (v >= 1 ? fmt(v, 2) : Number(v).toPrecision(2).replace(/\.?0+e/, "e"));
+const fmt = (n, d = 0) => n == null ? "n/a" : Number(n).toLocaleString("en-IN", { maximumFractionDigits: d, minimumFractionDigits: 0 });
+const mg = (v) => v == null ? "n/a" : (v >= 1 ? fmt(v, 2) : Number(v).toPrecision(2).replace(/\.?0+e/, "e"));
 const fail = (el, e) => { el.innerHTML = `<div class="err">This section's data could not be loaded (${esc(e.message)}). The rest of the page still works.</div>`; };
 const FOODS = {rice:"Rice",wheat:"Wheat",maize:"Maize",sorghum:"Sorghum (jowar)",millet:"Millets",chickpea:"Chickpea",lentil:"Lentil",pigeon_pea:"Pigeon pea (tur)",black_gram:"Black gram (urad)",green_gram:"Green gram (mung)",dry_beans:"Dry beans",dry_peas:"Dry peas",soybean:"Soybean",groundnut:"Groundnut",mustard_seed:"Mustard seed",sesame:"Sesame",cottonseed:"Cottonseed",sunflower_seed:"Sunflower seed",tea:"Tea",coffee:"Coffee",chilli_dried:"Dried chilli",black_pepper:"Black pepper",cardamom:"Cardamom",cumin:"Cumin",coriander_seed:"Coriander seed",turmeric:"Turmeric",ginger:"Ginger",mango:"Mango",banana:"Banana",grapes:"Grapes",pomegranate:"Pomegranate",apple:"Apple",orange:"Orange",lemon_lime:"Lemon / lime",papaya:"Papaya",guava:"Guava",pineapple:"Pineapple",tomato:"Tomato",potato:"Potato",onion:"Onion",brinjal:"Brinjal",okra:"Okra",cabbage:"Cabbage",cauliflower:"Cauliflower",chilli_fresh:"Green chilli / peppers",cucumber:"Cucumber",spinach:"Spinach",sugarcane:"Sugarcane",milk:"Milk",eggs:"Eggs",poultry_meat:"Poultry meat",bovine_meat:"Bovine meat",honey:"Honey",fish:"Fish",coconut:"Coconut"};
 let COUNTRY = {};
@@ -385,10 +410,10 @@ const ordinal = (n) => n + (["th","st","nd","rd"][(n % 100 - 20) % 10] || ["th",
 /* ---------- standards ---------- */
 let STD = [], STD_N = 50, CO_N = 40;
 function basisLabel(b) { return ({ specific: "", group: "group", residual: "catch-all", eu_default: "EU default", none: "none", not_loaded: "not compared", not_numeric: "printed as text" })[b] ?? b ?? ""; }
-const NONE = { EU: ["no limit", "EU sets none"], CODEX: ["—", "no Codex standard"], US: ["not permitted", "no tolerance"], IN: ["—", ""] };
+const NONE = { EU: ["no limit", "EU sets none"], CODEX: ["n/a", "no Codex standard"], US: ["not permitted", "no tolerance"], IN: ["n/a", ""] };
 function cell(v, b, j) {
   if (v == null) {
-    const [main, sub] = b === "none" ? NONE[j] : ["—", basisLabel(b)];
+    const [main, sub] = b === "none" ? NONE[j] : ["n/a", basisLabel(b)];
     return `<td class="n"><span class="muted">${esc(main)}</span><span class="basis">${esc(sub)}</span></td>`;
   }
   return `<td class="n">${mg(v)}<span class="basis">${esc(basisLabel(b))}</span></td>`;
@@ -452,7 +477,7 @@ function renderCompare() {
   keys.sort((a, b) => Math.max(...origins.map(o => by[b][o]?.notifications || 0)) - Math.max(...origins.map(o => by[a][o]?.notifications || 0)));
   $("#hc-head").innerHTML = `<tr><th>Outcome</th>${origins.map(o => `<th class="n">${esc(COUNTRY[o] || o)}</th>`).join("")}</tr>`;
   $("#hc-body").innerHTML = keys.slice(0, 16).map(k => `<tr><td>${esc(by[k].outcome)}</td>${origins.map(o => { const p = by[k][o];
-    return `<td class="n">${p && p.share_of_classified != null ? Math.round(100 * p.share_of_classified) + "%" : '<span class="muted">—</span>'}</td>`; }).join("")}</tr>`).join("");
+    return `<td class="n">${p && p.share_of_classified != null ? Math.round(100 * p.share_of_classified) + "%" : '<span class="muted">n/a</span>'}</td>`; }).join("")}</tr>`).join("");
 }
 async function health() {
   try {
@@ -476,7 +501,7 @@ async function intake() {
     const rows = (await get("rasff_india_measured")).slice(0, 40);
     $("#in-body").innerHTML = rows.map(r => {
       const c = grams(r.chronic_g), a = grams(r.acute_g);
-      const short = (g, n) => g == null ? '<span class="muted">—</span>' : (n < 300 ? `<span class="badge more">${g}</span>` : g);
+      const short = (g, n) => g == null ? '<span class="muted">n/a</span>' : (n < 300 ? `<span class="badge more">${g}</span>` : g);
       return `<tr><td class="data nw">${esc(r.date)}</td><td>${esc(clean(r.hazard))}</td><td>${esc(r.product || "")}</td><td class="n">${mg(r.mg_kg)}</td>
         <td class="n">${r.reason ? "" : short(c, r.chronic_g)}</td><td class="n">${r.reason ? "" : short(a, r.acute_g)}</td>
         <td>${r.reason ? `<span class="tag risk" title="${esc(r.reason)}">no safe amount</span> <span class="muted">${esc(r.reason.split(/[:(;]/)[0])}</span>` : `<span class="muted">${esc(r.guidance || "")}</span>`} <a href="${esc(r.url)}">notice</a></td></tr>`; }).join("")
@@ -522,7 +547,7 @@ async function classify() {
     out.innerHTML = `<div class="result">
       <h3>${hit ? esc(hit.name) : top[1] >= 0.6 ? esc(cap(top[0])) : "Unknown"}</h3>
       <p class="note">Decided because ${esc(decided)}.${hit ? ` Hazard class: ${esc(hit.class.replace(/_/g, " "))}.` : ""}</p>
-      ${effects.length ? `<h3>What this ${hit && hit.pclass ? "class of pesticide" : "hazard"} can cause</h3><ul>${effects.map(e => `<li>${esc(e.outcome)} <span class="muted">(${esc(e.exposure)}${e.onset ? ", " + esc(e.onset) : ""})</span> — <a href="${esc(e.url)}">${esc(e.source)}</a></li>`).join("")}</ul>` : hit ? `<p class="note">No single health outcome is asserted for this hazard.</p>` : ""}
+      ${effects.length ? `<h3>What this ${hit && hit.pclass ? "class of pesticide" : "hazard"} can cause</h3><ul>${effects.map(e => `<li>${esc(e.outcome)} <span class="muted">(${esc(e.exposure)}${e.onset ? ", " + esc(e.onset) : ""})</span>, <a href="${esc(e.url)}">${esc(e.source)}</a></li>`).join("")}</ul>` : hit ? `<p class="note">No single health outcome is asserted for this hazard.</p>` : ""}
       <h3>Model</h3>
       ${probs.slice(0, 3).map(p => `<div class="prob"><span>${esc(cap(p[0]))}</span><div class="track" aria-hidden="true"><div class="fill" style="transform:scaleX(${p[1]})"></div></div><span class="data">${Math.round(100 * p[1])}%</span></div>`).join("")}
       ${why.length ? `<p class="why">Driven by: ${esc(why.join(", "))}</p>` : ""}
@@ -541,7 +566,7 @@ function renderKB() {
       <span class="tag">${esc(h.hazard_class.replace(/_/g, " "))}</span>${h.iarc_group ? `<span class="tag ${h.iarc_group === "1" ? "risk" : h.iarc_group === "2A" ? "caution" : ""}">IARC ${esc(h.iarc_group)}</span>` : ""}
       <span class="muted">${esc(h.effects.map(e => e.outcome).slice(0, 2).join("; "))}</span></summary>
       <p class="note" style="margin-top:.6rem">${esc(h.summary || "")}</p>
-      ${h.effects.length ? `<ul>${h.effects.map(e => `<li><strong>${esc(e.outcome)}</strong> — ${esc(e.organ)}, ${esc(e.exposure)}${e.onset ? `, onset ${esc(e.onset)}` : ""}${(e.vulnerable || []).length ? `. Most at risk: ${esc(e.vulnerable.join(", "))}` : ""}. <span class="muted">${esc(e.evidence)}.</span> <a href="${esc(e.url)}">${esc(e.source)}</a></li>`).join("")}</ul>` : `<p class="note">No health outcome asserted (depends on substance and dose).</p>`}
+      ${h.effects.length ? `<ul>${h.effects.map(e => `<li><strong>${esc(e.outcome)}</strong>: ${esc(e.organ)}, ${esc(e.exposure)}${e.onset ? `, onset ${esc(e.onset)}` : ""}${(e.vulnerable || []).length ? `. Most at risk: ${esc(e.vulnerable.join(", "))}` : ""}. <span class="muted">${esc(e.evidence)}.</span> <a href="${esc(e.url)}">${esc(e.source)}</a></li>`).join("")}</ul>` : `<p class="note">No health outcome asserted (depends on substance and dose).</p>`}
     </details>`).join("") || `<div class="empty">No hazard matches. Try a broader word.</div>`;
 }
 async function hazards() {
@@ -566,7 +591,7 @@ function renderCo() {
   $("#co-more").hidden = q || total <= CO_N;
   $("#co-body").innerHTML = rows.map(c => `<tr${c.iso2 === "IN" ? ' style="font-weight:600"' : ""}><td>${esc(c.name)}<span class="basis">${esc(c.region || "")}</span></td>${
     COLS.slice(1).map(([key]) => { const v = coVal(c, key), y = key === "eu" ? null : c.ind && c.ind[key] ? c.ind[key][1] : null;
-      return `<td class="n">${v == null ? '<span class="muted">—</span>' : key === "eu" ? fmt(v) : fmt(v, 1) + "%"}${y ? `<span class="basis">${y}</span>` : ""}</td>`; }).join("")}</tr>`).join("")
+      return `<td class="n">${v == null ? '<span class="muted">n/a</span>' : key === "eu" ? fmt(v) : fmt(v, 1) + "%"}${y ? `<span class="basis">${y}</span>` : ""}</td>`; }).join("")}</tr>`).join("")
     || `<tr><td colspan="6" class="empty">No country matches.</td></tr>`;
 }
 async function countries() {
@@ -615,6 +640,22 @@ async function states() {
   } catch (e) { fail($("#st-body").closest(".tw"), e); }
 }
 
+/* ---------- prediction engine ---------- */
+async function engine() {
+  try {
+    const [f, e] = await Promise.all([get("state_forecast"), get("engine")]);
+    if (e && e.measured_values != null) $("#en-counts").textContent =
+      `In this snapshot: ${fmt(e.measured_values)} measured RASFF results usable by the engine, ${fmt(e.scenarios)} stored scenarios, ${fmt(e.state_year_rows)} state-year sampling rows.`;
+    if (f.status !== "ok") { $("#en-note").textContent = f.note || "No forecast in this snapshot."; $("#en-body").innerHTML = `<tr><td colspan="5" class="empty">${esc(f.status === "no_data" ? "No sampling data in this snapshot." : f.note || "Not enough history.")}</td></tr>`; return; }
+    const lv = (f.calibration && f.calibration.levels && f.calibration.levels["0.8"]) || null;
+    const cov = lv && lv.model && lv.model.coverage != null ? ` On earlier years (${f.calibration.pairs_scored} state-years, each predicted from older years only) the 80% intervals held the outcome ${Math.round(100 * lv.model.coverage)}% of the time; a plain binomial interval held it ${Math.round(100 * lv.binomial.coverage)}%.` : "";
+    $("#en-note").textContent = `${f.base_fy} to ${f.target_fy}. National rate in ${f.base_fy}: ${fmt(100 * f.national_rate_base, 1)}%. ${f.caveat}${cov}`;
+    $("#en-body").innerHTML = f.forecasts.map(r => `<tr><td>${esc(r.state)}</td><td class="n">${fmt(100 * r.observed_rate_base, 1)}%</td>
+      <td class="n">${fmt(100 * r.forecast_rate, 1)}%</td><td class="data">${fmt(100 * r.interval_low, 1)}% to ${fmt(100 * r.interval_high, 1)}%</td>
+      <td class="n">${fmt(100 * r.weight_on_own_history)}%</td></tr>`).join("");
+  } catch (err) { fail($("#en-body").closest(".tw"), err); }
+}
+
 /* ---------- nutrition ---------- */
 async function nutrition() {
   const el = $("#nu-body");
@@ -626,7 +667,7 @@ async function nutrition() {
       <div><h3>Processing (NOVA) of ${fmt(nova)} products</h3><div class="bars" id="nu-nova"></div></div></div>
       <h3>High in, of ${fmt(n.complete)} products with a complete nutrition table</h3><div class="bars" id="nu-high"></div>
       <h3>By category</h3><div class="tw"><table><thead><tr><th>Category</th><th class="n">Products</th><th class="n">Nutri-Score D or E</th><th class="n">Ultra-processed (NOVA 4)</th></tr></thead><tbody>${
-        n.categories.map(c => `<tr><td>${esc(c.category.replace(/^en:/, "").replace(/-/g, " "))}</td><td class="n">${fmt(c.products)}</td><td class="n">${c.graded ? Math.round(100 * c.de / c.graded) + "%" : "—"}</td><td class="n">${Math.round(100 * c.nova4 / c.products)}%</td></tr>`).join("")}</tbody></table></div>`;
+        n.categories.map(c => `<tr><td>${esc(c.category.replace(/^en:/, "").replace(/-/g, " "))}</td><td class="n">${fmt(c.products)}</td><td class="n">${c.graded ? Math.round(100 * c.de / c.graded) + "%" : "n/a"}</td><td class="n">${Math.round(100 * c.nova4 / c.products)}%</td></tr>`).join("")}</tbody></table></div>`;
     const NS = { a: "A", b: "B", c: "C", d: "D", e: "E" }, NOVA = { 1: "1 · unprocessed", 2: "2 · culinary ingredients", 3: "3 · processed", 4: "4 · ultra-processed" };
     bars($("#nu-ns"), n.nutriscore, Math.max(...n.nutriscore.map(x => x.n)), r => "Grade " + NS[r.g], r => r.n, r => Math.round(100 * r.n / graded) + "%");
     bars($("#nu-nova"), n.nova, Math.max(...n.nova.map(x => x.n)), r => NOVA[r.g] || r.g, r => r.n, r => Math.round(100 * r.n / nova) + "%");
@@ -640,7 +681,7 @@ async function sources() {
     const so = await get("sources");
     $("#so-body").innerHTML = so.map(s => `<tr><td>${esc(s.name)}</td><td class="muted">${esc(s.publisher)}</td>
       <td><span class="tag ${s.base_confidence === "high" ? "clear" : s.base_confidence === "medium" ? "caution" : "risk"}">${esc(s.base_confidence)}</span></td>
-      <td class="n">${s.rows == null ? "—" : fmt(s.rows)}</td><td class="muted">${esc((s.scope || [])[0] || "")}</td></tr>`).join("");
+      <td class="n">${s.rows == null ? "n/a" : fmt(s.rows)}</td><td class="muted">${esc((s.scope || [])[0] || "")}</td></tr>`).join("");
   } catch (e) { fail($("#so-body").closest(".tw"), e); }
 }
 
@@ -650,7 +691,7 @@ async function boot() {
   COUNTRY.ALL = "All origins";
   // Every section's data is small (the 1.4 MB model loads only on first use), so all
   // sections render up front: the layout is final before anyone follows an anchor.
-  await Promise.all([findings(), standards(), health(), intake(), hazards(), countries(), burden(), states(), nutrition(), sources()]);
+  await Promise.all([findings(), standards(), health(), intake(), hazards(), countries(), burden(), states(), engine(), nutrition(), sources()]);
   if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView({ behavior: "instant" }); }
   const links = [...document.querySelectorAll("nav.sections a")];
   const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.setAttribute("aria-current", a.getAttribute("href") === "#" + e.target.id)); }), { rootMargin: "-45% 0px -50% 0px" });

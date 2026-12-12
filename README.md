@@ -19,39 +19,46 @@ models, findings and limits:** [`docs/PLATFORM.md`](docs/PLATFORM.md).
 
 ## Run it locally
 
-Needs Python 3.12+ and Node 20+. You need a PostgreSQL database. The shared Supabase
-password is not in the repo, so use a local one:
+Needs Python 3.12+, Node 20+ and PostgreSQL binaries on the machine (`scoop install postgresql`
+on Windows). The cloud database is not required: `scripts/local_db.py` keeps a private cluster in
+`.localdb/` (git-ignored, port 5440, it never touches another Postgres on the machine).
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install pytest rapidfuzz psycopg2-binary numpy scipy networkx boto3 pytesseract click Pillow pdf2image beautifulsoup4 dateparser python-dotenv pdfplumber pydantic fastapi httpx asyncpg PyJWT bcrypt email-validator uvicorn scikit-learn certifi spacy
-.venv\Scripts\python.exe -m pytest tests/ -q
-```
-
-Then, with `DATABASE_URL` pointing at an empty UTF-8 database (create it with
-`createdb -E UTF8 -T template0 foodsafe`):
-
-```powershell
-$env:DATABASE_URL = "postgresql://postgres@127.0.0.1:5432/foodsafe"
-.venv\Scripts\python.exe -m scripts.bootstrap_db                      # schema + migrations
-.venv\Scripts\python.exe -m pipeline.run_and_log rasff --limit 2300   # real EU RASFF records, India origin
-.venv\Scripts\python.exe -m models.rasff_burden                       # burden scenarios from measured values
+.venv\Scripts\python.exe -m pytest tests/ -q                          # 600+ tests, no database needed
+.venv\Scripts\python.exe -m scripts.local_db up                       # create, start and migrate the local database
+$env:DATABASE_URL = (.venv\Scripts\python.exe -m scripts.local_db url) # wins over the DATABASE_URL in .env
+$env:JWT_SECRET = "local-dev-secret"
+.venv\Scripts\python.exe -m scripts.run_ingest_local --skip-browser   # the daily ingest, step by step, with a results table
 .venv\Scripts\python.exe -m uvicorn api.main:app --port 8000          # API at /docs
 cd frontend; npm install; npm run dev                                   # app at localhost:3000
 ```
 
+`scripts.run_ingest_local` is `.github/workflows/ingest.yml` as one command (quick limits by default,
+`--full` for the scheduled ones). Sources that need a headless browser are skipped with
+`--skip-browser`; AGMARKNET only answers from an Indian connection and has its own workflow.
+`python -m scripts.local_db status | down | reset` shows state, stops it, or deletes the data.
+If the cloud database rejects your password, see [`docs/SUPABASE_RECOVERY.md`](docs/SUPABASE_RECOVERY.md).
+
 Input to result without a database: `GET /v1/disease/estimate?concentration_ug_per_kg=10&intake_g_per_day=100`
 returns exposure, expected liver-cancer cases a year with a 95% interval, and the margin of exposure.
-With the ingest done, `GET /v1/disease/rasff-burden` returns the stored scenarios.
+With the ingest done, `GET /v1/disease/rasff-burden` returns the stored scenarios and
+`GET /v1/meta/state-forecast` returns next year's expected non-conforming share per state.
 
-## What it does today (2026-12-12)
+## What works today (2026-12-13)
 
 - Compares India's legal limits with the EU, Codex and the US, links contamination records to the
   diseases their hazards cause, and gives packaged-food and country context (sections below).
-- Disease engine: `models/burden_engine.py` (JECFA aflatoxin potency, Monte Carlo, margin of
-  exposure; reproduces Liu & Wu 2010), `models/rasff_burden.py` (scenarios from measured RASFF
-  values), and `models/burden_state.py` (state layer with the plausibility bound, consistency check
-  and sensitivity ranking). Design and tests: [`docs/PREDICTION_ENGINE.md`](docs/PREDICTION_ENGINE.md).
+- **Prediction engine, two layers** ([`docs/PREDICTION_ENGINE.md`](docs/PREDICTION_ENGINE.md)):
+  - Dose-response: `models/burden_engine.py` (JECFA aflatoxin potency, Monte Carlo, margin of exposure;
+    reproduces Liu and Wu 2010), `models/rasff_burden.py` (scenarios from measured RASFF values) and
+    `models/burden_state.py` (state layer, plausibility bound, consistency check, sensitivity ranking).
+  - Occurrence: `models/state_forecast.py` forecasts each state's non-conforming share for the next
+    fiscal year with an 80% interval, fitted to the real Lok Sabha sampling figures and scored on earlier
+    years (see the doc for the measured coverage).
+- Runs end to end on a local database: schema, every public ingest, derived tables, API.
+- The daily cloud ingest has succeeded every day from 2026-12-07 to 2026-12-11 (`gh run list`).
 - RASFF ingest reads the API's current `findings` field (it used to be `hazards`; the change had
   silently stopped hazard ingestion).
 
@@ -60,8 +67,9 @@ With the ingest done, `GET /v1/disease/rasff-burden` returns the stored scenario
 1. Load state inputs: HCES intake by state, state hepatitis B carrier share, observed liver-cancer
    cases by state (ICMR-NCRP or GBD). Without the last one the plausibility bound cannot run.
 2. The occurrence review (aflatoxin concentrations by food) that replaces RASFF as the contamination input.
-3. Limit scenarios (cap concentrations at India's, the EU's, Codex's limit) and Sobol sensitivity.
+3. Limit scenarios (cap concentrations at India's, the EU's, Codex's limit) and variance-based sensitivity.
 4. DALYs from cases; surface the burden results in the Next.js app.
+5. A learned layer, only once contamination and illness are recorded for the same places.
 
 ## What was added on 2026-10-06
 
