@@ -178,7 +178,12 @@ def _hazard_row(h: dict) -> Optional[dict]:
     name = (h.get("name") or "").strip()
     if not name:
         return None
-    category = ((h.get("hazardCategory") or {}).get("description") or "").strip() or None
+    # The API now names the category on the finding's catalogue entry (findingType / afType)
+    # instead of a separate hazardCategory object; read either.
+    cat = h.get("hazardCategory") or {}
+    category = ((cat.get("description") if isinstance(cat, dict) else cat)
+                or (h.get("findingCatalogue") or {}).get("findingType") or "")
+    category = str(category).strip() or None
     # "Aflatoxin B1  - mycotoxins" -> "Aflatoxin B1"
     label = re.sub(r"\s+-\s+" + re.escape(category or "") + r"\s*$", "", name).strip() if category else name
     value, qualifier = parse_result(h.get("analyticalResult"))
@@ -237,7 +242,7 @@ def parse_notification(listed: dict, detail: Optional[dict], require_india: bool
         row["actions_taken"] = sorted({desc(m.get("actionTaken")) for m in product.get("measures") or [] if desc(m.get("actionTaken"))})
         if not row["risk_decision"]:
             row["risk_decision"] = ((detail.get("risk") or {}).get("riskDecision") or None)
-        row["hazards"] = [r for r in (_hazard_row(h) for h in product.get("hazards") or []) if r]
+        row["hazards"] = [r for r in (_hazard_row(h) for h in (product.get("hazards") or product.get("findings") or [])) if r]
     return row
 
 

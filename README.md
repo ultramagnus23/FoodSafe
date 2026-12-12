@@ -17,6 +17,52 @@ from open data): [`docs/RESEARCH_PLAN.md`](docs/RESEARCH_PLAN.md), summarised fo
 [foodsafev2.vercel.app/brief](https://foodsafev2.vercel.app/brief). **Platform structure,
 models, findings and limits:** [`docs/PLATFORM.md`](docs/PLATFORM.md).
 
+## Run it locally
+
+Needs Python 3.12+ and Node 20+. You need a PostgreSQL database. The shared Supabase
+password is not in the repo, so use a local one:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install pytest rapidfuzz psycopg2-binary numpy scipy networkx boto3 pytesseract click Pillow pdf2image beautifulsoup4 dateparser python-dotenv pdfplumber pydantic fastapi httpx asyncpg PyJWT bcrypt email-validator uvicorn scikit-learn certifi spacy
+.venv\Scripts\python.exe -m pytest tests/ -q
+```
+
+Then, with `DATABASE_URL` pointing at an empty UTF-8 database (create it with
+`createdb -E UTF8 -T template0 foodsafe`):
+
+```powershell
+$env:DATABASE_URL = "postgresql://postgres@127.0.0.1:5432/foodsafe"
+.venv\Scripts\python.exe -m scripts.bootstrap_db                      # schema + migrations
+.venv\Scripts\python.exe -m pipeline.run_and_log rasff --limit 2300   # real EU RASFF records, India origin
+.venv\Scripts\python.exe -m models.rasff_burden                       # burden scenarios from measured values
+.venv\Scripts\python.exe -m uvicorn api.main:app --port 8000          # API at /docs
+cd frontend; npm install; npm run dev                                   # app at localhost:3000
+```
+
+Input to result without a database: `GET /v1/disease/estimate?concentration_ug_per_kg=10&intake_g_per_day=100`
+returns exposure, expected liver-cancer cases a year with a 95% interval, and the margin of exposure.
+With the ingest done, `GET /v1/disease/rasff-burden` returns the stored scenarios.
+
+## What it does today (2026-12-12)
+
+- Compares India's legal limits with the EU, Codex and the US, links contamination records to the
+  diseases their hazards cause, and gives packaged-food and country context (sections below).
+- Disease engine: `models/burden_engine.py` (JECFA aflatoxin potency, Monte Carlo, margin of
+  exposure; reproduces Liu & Wu 2010), `models/rasff_burden.py` (scenarios from measured RASFF
+  values), and `models/burden_state.py` (state layer with the plausibility bound, consistency check
+  and sensitivity ranking). Design and tests: [`docs/PREDICTION_ENGINE.md`](docs/PREDICTION_ENGINE.md).
+- RASFF ingest reads the API's current `findings` field (it used to be `hazards`; the change had
+  silently stopped hazard ingestion).
+
+## What comes next
+
+1. Load state inputs: HCES intake by state, state hepatitis B carrier share, observed liver-cancer
+   cases by state (ICMR-NCRP or GBD). Without the last one the plausibility bound cannot run.
+2. The occurrence review (aflatoxin concentrations by food) that replaces RASFF as the contamination input.
+3. Limit scenarios (cap concentrations at India's, the EU's, Codex's limit) and Sobol sensitivity.
+4. DALYs from cases; surface the burden results in the Next.js app.
+
 ## What was added on 2026-10-06
 
 | Area | What | Where |
@@ -48,9 +94,9 @@ Each line says how it was verified. Where something is only reported, it says so
   a newer source; fixed the same day, `schema_migration_009/017`, and the sync
   step has passed against the production database since). Before that, every
   scheduled run since the workflow was created (2026-07-04) failed because the
-  original Supabase project had been deleted — 6 successes and 71 failures in
+  original Supabase project had been deleted, 6 successes and 71 failures in
   total (`gh run list`).
-- **Database:** Supabase, recreated 2026-09-11 and **real-only** — no synthetic
+- **Database:** Supabase, recreated 2026-09-11 and **real-only**, no synthetic
   rows (`seed_demo.sql` / `pipeline/seed_enforcement.py` are not loaded in
   production).
 - **Tests:** 536 passing on 2026-10-03 (`pytest tests/`).
@@ -59,7 +105,7 @@ Each line says how it was verified. Where something is only reported, it says so
   legal limits (FSSAI 1,573; EU 35,351 MRLs + 403 contaminant levels; Codex
   6,490 + 134; US 12,668), 789 hazard→outcome links, 39,172 country indicator
   values, 10,494 WHO burden rows and 21,188 packaged foods, and recomputed 1,711
-  India-vs-world comparisons (India above the EU in 831) — the same counts as the
+  India-vs-world comparisons (India above the EU in 831), the same counts as the
   local verification. Whole run: 9 minutes.
 - **EU RASFF, every origin, in production:** backfilled 2026-10-03 (runs
   37105982825 and 37109255918, job logs): 32,786 notifications from 164 origins,
@@ -84,14 +130,14 @@ Each line says how it was verified. Where something is only reported, it says so
 | Source | What it is | Status |
 |---|---|---|
 | openFDA food enforcement | US recalls (comparison baseline, ~119 rows on 2026-09-16, not re-counted) | real, converged |
-| Lok Sabha — state enforcement | State/UT × year samples analysed, cases, convictions, licences cancelled (350 rows, job log 2026-09-18) | real |
-| **Lok Sabha — state sampling outcomes** | State/UT × year samples analysed **vs found non-conforming**, 2013-14 → 2025-26 (539 rows from 16 strictly-validated tables, job log 2026-09-18) — [`docs/LOKSABHA_SAMPLING.md`](docs/LOKSABHA_SAMPLING.md) | real; the only source with a pass side |
-| **Lok Sabha — pesticide residues (MPRNL)** | National commodity × period counts of samples analysed **vs above the FSSAI residue limit**, 2012-13 → 2018-19 (73 rows from 6 answers; production run 2026-09-19 inserted the same 73 as the local check, job log) — [`docs/LOKSABHA_PESTICIDE.md`](docs/LOKSABHA_PESTICIDE.md) | real contamination test results with a pass side, national grain only; 8 of 16 multiply-reported cells disagree between an early and later vintage |
+| Lok Sabha: state enforcement | State/UT × year samples analysed, cases, convictions, licences cancelled (350 rows, job log 2026-09-18) | real |
+| **Lok Sabha: state sampling outcomes** | State/UT × year samples analysed **vs found non-conforming**, 2013-14 → 2025-26 (539 rows from 16 strictly-validated tables, job log 2026-09-18), [`docs/LOKSABHA_SAMPLING.md`](docs/LOKSABHA_SAMPLING.md) | real; the only source with a pass side |
+| **Lok Sabha: pesticide residues (MPRNL)** | National commodity × period counts of samples analysed **vs above the FSSAI residue limit**, 2012-13 → 2018-19 (73 rows from 6 answers; production run 2026-09-19 inserted the same 73 as the local check, job log), [`docs/LOKSABHA_PESTICIDE.md`](docs/LOKSABHA_PESTICIDE.md) | real contamination test results with a pass side, national grain only; 8 of 16 multiply-reported cells disagree between an early and later vintage |
 | FSSAI Annual Report | national enforcement metrics, 3 fiscal years | real |
 | FSSAI labs / commissioners | testing-lab (255) and state-commissioner directories | real directories |
 | AGMARKNET | district/commodity reference geography | real but flaky: the API returned HTTP 400 in every run I checked (2026-09-16 → 09-18) |
 | Local news (5 metros) | locality-tagged food-safety events | real but thin (~1 usable record per run) |
-| OpenAlex + Europe PMC | ~1,860 peer-reviewed papers linking 9 contaminants to health outcomes (derived from run logs; `GET /v1/research/summary` gives the live count) | a citation layer — feeds no score |
+| OpenAlex + Europe PMC | ~1,860 peer-reviewed papers linking 9 contaminants to health outcomes (derived from run logs; `GET /v1/research/summary` gives the live count) | a citation layer, feeds no score |
 | FoSCoS recalls | the regulator's recall portal | **gated**: see below |
 
 **There is no district-level India risk data**, so the district risk map is
@@ -141,7 +187,7 @@ failure) are meant to be reported to one rolling GitHub issue by
 `scripts/ingest_alert.py`. The old alert steps never worked (their label didn't
 exist); the replacement is unit-tested with a fake `gh` and **fired for real on
 2026-09-19** (issue #8: the FoSCoS scraper could not classify a failed page load,
-which turned out to be the runner's usual non-connection — see
+which turned out to be the runner's usual non-connection, see
 `docs/PAPER_SCOPING.md` §5b; issue #8 can be closed once the next run is clean).
 
 ## Not done / open

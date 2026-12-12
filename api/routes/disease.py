@@ -3,6 +3,8 @@ FoodSafe India — Disease Burden Routes
 GET /v1/disease/district/{district_id}
 GET /v1/disease/contaminant/{contaminant_id}/map
 GET /v1/disease/alerts
+GET /v1/disease/estimate            (open) aflatoxin input -> expected cases
+GET /v1/disease/rasff-burden        (open) scenario estimates from measured RASFF results
 GET /v1/disease/benchmark/{contaminant_id}/{commodity_id}
 
 Every response includes disclaimer, evidence_grade, and inference_type per
@@ -15,7 +17,7 @@ from __future__ import annotations
 import logging
 from typing import Optional
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
 from api.auth_utils import get_current_user, CurrentUser
@@ -394,3 +396,71 @@ async def benchmark(
         evidence_grade=evidence_grade,
         disclaimer=build_disclaimer(commodity["name_canonical"], district_name),
     )
+
+
+# ============================================================
+# OPEN ROUTES: the burden engine from input to result (no login)
+# ============================================================
+
+_OPEN_CAVEAT = ("A scenario from the inputs given, using JECFA 2016 cancer potencies and a Monte Carlo over "
+                "hepatitis B prevalence and potency. It is not a count of illness in any place.")
+
+
+class AflatoxinEstimate(BaseModel):
+    exposure_median_ng_per_kg_bw_day: float
+    incidence_median_per_100k: float
+    cases_median: float
+    cases_p2_5: float
+    cases_p97_5: float
+    margin_of_exposure_median: Optional[float]
+    moe_concern: bool
+    population: float
+    draws: int
+    potency_source: str
+    caveat: str
+
+
+@disease_router.get("/estimate", response_model=AflatoxinEstimate)
+async def estimate_aflatoxin(
+    concentration_ug_per_kg: float = Query(..., ge=0, le=1_000_000, description="aflatoxin B1 in the food, ug/kg"),
+    intake_g_per_day: float = Query(..., ge=0, le=5_000, description="grams of that food eaten per day"),
+    body_weight_kg: float = Query(60.0, ge=5, le=200),
+    hbsag_prevalence: float = Query(0.0296, ge=0, le=1, description="share of people who are hepatitis B carriers"),
+    population: float = Query(1_000_000, gt=0, le=2e9),
+    draws: int = Query(2_000, ge=200, le=10_000),
+):
+    """Expected liver-cancer cases per year if a population ate this food at this concentration."""
+    from models import burden_engine as B
+    from models import burden_state as S
+    s = S.StateInputs(
+        state="input", population=population,
+        foods=[("food", "aflatoxin_b1", B.Dist("fixed", concentration_ug_per_kg), B.Dist("fixed", intake_g_per_day))],
+        body_weight_kg=B.Dist("fixed", body_weight_kg), hbsag_prevalence=B.Dist("fixed", hbsag_prevalence))
+    r = S.state_burden([s], draws=draws)[0]
+    return AflatoxinEstimate(
+        **{k: r[k] for k in ("exposure_median_ng_per_kg_bw_day", "incidence_median_per_100k", "cases_median",
+                             "cases_p2_5", "cases_p97_5", "margin_of_exposure_median", "moe_concern",
+                             "potency_source")},
+        population=population, draws=draws, caveat=_OPEN_CAVEAT)
+
+
+@disease_router.get("/rasff-burden")
+async def rasff_burden(origin: str = Query("IN", pattern=r"^[A-Z]{2}$")):
+    """Scenario estimates built from the measured results in EU RASFF notifications (models/rasff_burden.py)."""
+    pool = get_pool()
+    async with pool.acquire() as conn:
+        rows = await conn.fetch(
+            """SELECT e.*, c.name_canonical AS commodity FROM rasff_burden_estimates e
+               LEFT JOIN commodities c ON c.id = e.commodity_id
+               WHERE e.origin = $1 ORDER BY e.cases_per_year_median DESC NULLS LAST, e.hazard_quotient_p95 DESC NULLS LAST""",
+            origin)
+    out = []
+    for r in rows:
+        d = {k: (float(v) if hasattr(v, "as_tuple") else v) for k, v in dict(r).items()}
+        for k in ("computed_at",):
+            if d.get(k) is not None:
+                d[k] = str(d[k])
+        out.append(d)
+    return {"origin": origin, "estimates": out,
+            "caveat": out[0]["basis"] if out else
+            "No estimates yet: they need at least 5 exact measured results for one hazard in one identifiable food."}
