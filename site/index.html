@@ -652,7 +652,7 @@ async function engine() {
     $("#en-note").textContent = `${f.base_fy} to ${f.target_fy}. National rate in ${f.base_fy}: ${fmt(100 * f.national_rate_base, 1)}%. ${f.caveat}${cov}`;
     $("#en-body").innerHTML = f.forecasts.map(r => `<tr><td>${esc(r.state)}</td><td class="n">${fmt(100 * r.observed_rate_base, 1)}%</td>
       <td class="n">${fmt(100 * r.forecast_rate, 1)}%</td><td class="data">${fmt(100 * r.interval_low, 1)}% to ${fmt(100 * r.interval_high, 1)}%</td>
-      <td class="n">${fmt(100 * r.weight_on_own_history)}%</td></tr>`).join("");
+      <td class="n">${fmt(100 * r.weight_on_own_history, 1)}%</td></tr>`).join("");
   } catch (err) { fail($("#en-body").closest(".tw"), err); }
 }
 
