@@ -1,0 +1,5396 @@
+{
+"what": "Real State/UT x fiscal-year counts of food samples analysed and found non-conforming, copied from the state_sampling_annual table after running pipeline.sources.loksabha_sampling against sansad.in (Lok Sabha written answers). Unchanged rows, no synthetic data. Used by tests/test_state_forecast_real.py so CI needs no database.",
+"pulled_on": "2026-12-13",
+"rows": [
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 16,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 156,
+"samples_non_conforming": 25,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 268,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 268,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 268,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 700,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 700,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 700,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 850,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 1200,
+"samples_non_conforming": 46,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 1200,
+"samples_non_conforming": 46,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 810,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Andaman and Nicobar Islands",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 4038,
+"samples_non_conforming": 716,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 2788,
+"samples_non_conforming": 290,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 4860,
+"samples_non_conforming": 870,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 4687,
+"samples_non_conforming": 552,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4715,
+"samples_non_conforming": 692,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4715,
+"samples_non_conforming": 692,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4715,
+"samples_non_conforming": 692,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 2329,
+"samples_non_conforming": 383,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 2329,
+"samples_non_conforming": 383,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 2329,
+"samples_non_conforming": 383,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 5290,
+"samples_non_conforming": 533,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 3607,
+"samples_non_conforming": 314,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 3607,
+"samples_non_conforming": 314,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 6439,
+"samples_non_conforming": 472,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 5984,
+"samples_non_conforming": 514,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Andhra Pradesh",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 5798,
+"samples_non_conforming": 429,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 213,
+"samples_non_conforming": 9,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 258,
+"samples_non_conforming": 29,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 290,
+"samples_non_conforming": 30,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 302,
+"samples_non_conforming": 10,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 291,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 291,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 291,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 169,
+"samples_non_conforming": 15,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 169,
+"samples_non_conforming": 15,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 169,
+"samples_non_conforming": 15,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 108,
+"samples_non_conforming": 2,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 258,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 258,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 501,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 125,
+"samples_non_conforming": 9,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Arunachal Pradesh",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 191,
+"samples_non_conforming": 10,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 435,
+"samples_non_conforming": 53,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 595,
+"samples_non_conforming": 74,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 503,
+"samples_non_conforming": 72,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 526,
+"samples_non_conforming": 67,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 515,
+"samples_non_conforming": 111,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 515,
+"samples_non_conforming": 111,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 515,
+"samples_non_conforming": 111,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 672,
+"samples_non_conforming": 109,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 672,
+"samples_non_conforming": 109,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 672,
+"samples_non_conforming": 109,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 520,
+"samples_non_conforming": 67,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 602,
+"samples_non_conforming": 99,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 602,
+"samples_non_conforming": 99,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 1139,
+"samples_non_conforming": 125,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 1705,
+"samples_non_conforming": 234,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Assam",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 1444,
+"samples_non_conforming": 117,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 1103,
+"samples_non_conforming": 121,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 1320,
+"samples_non_conforming": 7,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 1447,
+"samples_non_conforming": 35,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 2427,
+"samples_non_conforming": 42,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4135,
+"samples_non_conforming": 372,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4135,
+"samples_non_conforming": 372,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4135,
+"samples_non_conforming": 372,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1224,
+"samples_non_conforming": 144,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1224,
+"samples_non_conforming": 144,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1224,
+"samples_non_conforming": 144,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 555,
+"samples_non_conforming": 17,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 2935,
+"samples_non_conforming": 92,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 2935,
+"samples_non_conforming": 92,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 2806,
+"samples_non_conforming": 126,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 2863,
+"samples_non_conforming": 124,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Bihar",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 1850,
+"samples_non_conforming": 94,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 146,
+"samples_non_conforming": 9,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 102,
+"samples_non_conforming": 5,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 206,
+"samples_non_conforming": 15,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 251,
+"samples_non_conforming": 19,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 315,
+"samples_non_conforming": 30,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 315,
+"samples_non_conforming": 30,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 315,
+"samples_non_conforming": 30,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 292,
+"samples_non_conforming": 32,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 292,
+"samples_non_conforming": 32,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 292,
+"samples_non_conforming": 32,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 388,
+"samples_non_conforming": 28,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 473,
+"samples_non_conforming": 64,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 473,
+"samples_non_conforming": 64,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 311,
+"samples_non_conforming": 49,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 374,
+"samples_non_conforming": 65,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chandigarh",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 603,
+"samples_non_conforming": 53,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 294,
+"samples_non_conforming": 112,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 540,
+"samples_non_conforming": 195,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 1026,
+"samples_non_conforming": 298,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 1693,
+"samples_non_conforming": 425,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 988,
+"samples_non_conforming": 208,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 988,
+"samples_non_conforming": 208,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 988,
+"samples_non_conforming": 208,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 834,
+"samples_non_conforming": 165,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 834,
+"samples_non_conforming": 165,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 834,
+"samples_non_conforming": 165,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 1436,
+"samples_non_conforming": 180,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 1468,
+"samples_non_conforming": 96,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 1468,
+"samples_non_conforming": 96,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 1373,
+"samples_non_conforming": 167,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 2069,
+"samples_non_conforming": 270,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Chhattisgarh",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 2065,
+"samples_non_conforming": 214,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 6,
+"samples_non_conforming": 3,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 65,
+"samples_non_conforming": 5,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 44,
+"samples_non_conforming": 3,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 58,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 58,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 58,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 75,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 75,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 75,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 234,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 164,
+"samples_non_conforming": 10,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 164,
+"samples_non_conforming": 10,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 185,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 56,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 151,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Daman and Diu",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 40,
+"samples_non_conforming": 0,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Daman and Diu",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 65,
+"samples_non_conforming": 3,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Daman and Diu",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 106,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Daman and Diu",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 145,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Daman and Diu",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 145,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Daman and Diu",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 145,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 1187,
+"samples_non_conforming": 118,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 1484,
+"samples_non_conforming": 151,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 1472,
+"samples_non_conforming": 239,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 1152,
+"samples_non_conforming": 120,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 2461,
+"samples_non_conforming": 485,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 2461,
+"samples_non_conforming": 485,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 2461,
+"samples_non_conforming": 485,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1509,
+"samples_non_conforming": 214,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1509,
+"samples_non_conforming": 214,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1509,
+"samples_non_conforming": 214,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 1956,
+"samples_non_conforming": 218,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 3133,
+"samples_non_conforming": 255,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 3133,
+"samples_non_conforming": 255,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 3412,
+"samples_non_conforming": 150,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 2624,
+"samples_non_conforming": 130,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Delhi",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 1684,
+"samples_non_conforming": 109,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 696,
+"samples_non_conforming": 37,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 800,
+"samples_non_conforming": 81,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 1155,
+"samples_non_conforming": 72,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 874,
+"samples_non_conforming": 111,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 1550,
+"samples_non_conforming": 88,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 1550,
+"samples_non_conforming": 88,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 1550,
+"samples_non_conforming": 88,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 329,
+"samples_non_conforming": 31,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 329,
+"samples_non_conforming": 31,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 329,
+"samples_non_conforming": 31,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 200,
+"samples_non_conforming": 14,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 699,
+"samples_non_conforming": 103,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 699,
+"samples_non_conforming": 103,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 599,
+"samples_non_conforming": 16,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 1172,
+"samples_non_conforming": 74,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Goa",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 2492,
+"samples_non_conforming": 321,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 10495,
+"samples_non_conforming": 900,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 11700,
+"samples_non_conforming": 1243,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 14891,
+"samples_non_conforming": 1242,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 11329,
+"samples_non_conforming": 839,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 9884,
+"samples_non_conforming": 822,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 9884,
+"samples_non_conforming": 822,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 9884,
+"samples_non_conforming": 822,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 13284,
+"samples_non_conforming": 1056,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 13284,
+"samples_non_conforming": 1056,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 13284,
+"samples_non_conforming": 1056,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 13663,
+"samples_non_conforming": 824,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 14562,
+"samples_non_conforming": 978,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 14562,
+"samples_non_conforming": 978,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 15841,
+"samples_non_conforming": 910,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 12387,
+"samples_non_conforming": 901,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Gujarat",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 11903,
+"samples_non_conforming": 824,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 2101,
+"samples_non_conforming": 293,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 2261,
+"samples_non_conforming": 222,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 2063,
+"samples_non_conforming": 180,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 2033,
+"samples_non_conforming": 188,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 2929,
+"samples_non_conforming": 737,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 2929,
+"samples_non_conforming": 737,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 2929,
+"samples_non_conforming": 737,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 2596,
+"samples_non_conforming": 696,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 2596,
+"samples_non_conforming": 696,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 2596,
+"samples_non_conforming": 696,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 4235,
+"samples_non_conforming": 1182,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 4445,
+"samples_non_conforming": 1425,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 4445,
+"samples_non_conforming": 1425,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 3485,
+"samples_non_conforming": 856,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 2233,
+"samples_non_conforming": 500,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Haryana",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 2335,
+"samples_non_conforming": 723,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 794,
+"samples_non_conforming": 164,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 725,
+"samples_non_conforming": 461,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 390,
+"samples_non_conforming": 53,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 315,
+"samples_non_conforming": 57,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 229,
+"samples_non_conforming": 43,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 229,
+"samples_non_conforming": 43,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 229,
+"samples_non_conforming": 43,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1568,
+"samples_non_conforming": 420,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1568,
+"samples_non_conforming": 420,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1568,
+"samples_non_conforming": 420,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 1745,
+"samples_non_conforming": 308,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 2720,
+"samples_non_conforming": 729,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 2720,
+"samples_non_conforming": 729,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 1618,
+"samples_non_conforming": 401,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 1587,
+"samples_non_conforming": 293,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Himachal Pradesh",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 1589,
+"samples_non_conforming": 321,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 2851,
+"samples_non_conforming": 682,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 2462,
+"samples_non_conforming": 621,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 1215,
+"samples_non_conforming": 334,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 2952,
+"samples_non_conforming": 1114,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 3600,
+"samples_non_conforming": 1416,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 3600,
+"samples_non_conforming": 1416,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 3600,
+"samples_non_conforming": 1416,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 4094,
+"samples_non_conforming": 871,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 4094,
+"samples_non_conforming": 871,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 4094,
+"samples_non_conforming": 871,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 8109,
+"samples_non_conforming": 1735,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 13502,
+"samples_non_conforming": 1195,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 13502,
+"samples_non_conforming": 1195,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 9057,
+"samples_non_conforming": 750,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 6955,
+"samples_non_conforming": 651,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jammu and Kashmir",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 6546,
+"samples_non_conforming": 664,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 725,
+"samples_non_conforming": 144,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 509,
+"samples_non_conforming": 112,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 499,
+"samples_non_conforming": 208,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 499,
+"samples_non_conforming": 208,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 499,
+"samples_non_conforming": 208,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 581,
+"samples_non_conforming": 216,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 581,
+"samples_non_conforming": 216,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 581,
+"samples_non_conforming": 216,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 175,
+"samples_non_conforming": 85,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 943,
+"samples_non_conforming": 370,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 943,
+"samples_non_conforming": 370,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 384,
+"samples_non_conforming": 292,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 364,
+"samples_non_conforming": 138,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Jharkhand",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 1281,
+"samples_non_conforming": 356,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 2153,
+"samples_non_conforming": 133,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 2107,
+"samples_non_conforming": 311,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 2340,
+"samples_non_conforming": 433,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 2837,
+"samples_non_conforming": 341,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 3945,
+"samples_non_conforming": 456,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 3945,
+"samples_non_conforming": 456,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 3945,
+"samples_non_conforming": 456,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 5217,
+"samples_non_conforming": 319,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 5217,
+"samples_non_conforming": 319,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 5217,
+"samples_non_conforming": 319,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 5844,
+"samples_non_conforming": 150,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 3416,
+"samples_non_conforming": 322,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 3416,
+"samples_non_conforming": 322,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 5492,
+"samples_non_conforming": 286,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 9371,
+"samples_non_conforming": 662,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Karnataka",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 13349,
+"samples_non_conforming": 537,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 664,
+"samples_non_conforming": 138,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 2735,
+"samples_non_conforming": 464,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 2196,
+"samples_non_conforming": 459,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 1784,
+"samples_non_conforming": 457,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4378,
+"samples_non_conforming": 781,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4378,
+"samples_non_conforming": 781,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4378,
+"samples_non_conforming": 781,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 6971,
+"samples_non_conforming": 1020,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 6971,
+"samples_non_conforming": 1020,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 6971,
+"samples_non_conforming": 1020,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 7855,
+"samples_non_conforming": 925,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 8533,
+"samples_non_conforming": 1362,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 8533,
+"samples_non_conforming": 1362,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 10792,
+"samples_non_conforming": 1304,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 10767,
+"samples_non_conforming": 1635,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Kerala",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 16746,
+"samples_non_conforming": 1863,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Ladakh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Ladakh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Ladakh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Ladakh",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 47,
+"samples_non_conforming": 19,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Ladakh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 220,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Ladakh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 220,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Ladakh",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 638,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Ladakh",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 417,
+"samples_non_conforming": 45,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Ladakh",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 519,
+"samples_non_conforming": 26,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Lakshadweep",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 4599,
+"samples_non_conforming": 1433,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 9131,
+"samples_non_conforming": 1412,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 9994,
+"samples_non_conforming": 1311,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 5461,
+"samples_non_conforming": 609,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 7063,
+"samples_non_conforming": 1369,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 7063,
+"samples_non_conforming": 1369,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 7063,
+"samples_non_conforming": 1369,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 10886,
+"samples_non_conforming": 2162,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 10886,
+"samples_non_conforming": 2162,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 10886,
+"samples_non_conforming": 2162,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 16059,
+"samples_non_conforming": 2900,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 12507,
+"samples_non_conforming": 2092,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 12507,
+"samples_non_conforming": 2092,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 13998,
+"samples_non_conforming": 2022,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 13920,
+"samples_non_conforming": 1635,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Madhya Pradesh",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 12448,
+"samples_non_conforming": 757,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 7516,
+"samples_non_conforming": 1523,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 6985,
+"samples_non_conforming": 1162,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 8066,
+"samples_non_conforming": 2195,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 10030,
+"samples_non_conforming": 2529,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4742,
+"samples_non_conforming": 1036,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4742,
+"samples_non_conforming": 1036,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 4742,
+"samples_non_conforming": 1036,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 4733,
+"samples_non_conforming": 874,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 4733,
+"samples_non_conforming": 874,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 4733,
+"samples_non_conforming": 874,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 9580,
+"samples_non_conforming": 1454,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 11077,
+"samples_non_conforming": 1340,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 11077,
+"samples_non_conforming": 1340,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 5087,
+"samples_non_conforming": 1174,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 5403,
+"samples_non_conforming": 1250,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Maharashtra",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 7694,
+"samples_non_conforming": 1335,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 67,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 207,
+"samples_non_conforming": 30,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 388,
+"samples_non_conforming": 56,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 388,
+"samples_non_conforming": 56,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 388,
+"samples_non_conforming": 56,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 235,
+"samples_non_conforming": 19,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 235,
+"samples_non_conforming": 19,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 235,
+"samples_non_conforming": 19,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 236,
+"samples_non_conforming": 3,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 169,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 169,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 168,
+"samples_non_conforming": 3,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 126,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Manipur",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 570,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 14,
+"samples_non_conforming": 7,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 34,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 87,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 43,
+"samples_non_conforming": 3,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 81,
+"samples_non_conforming": 3,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 81,
+"samples_non_conforming": 3,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 81,
+"samples_non_conforming": 3,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 48,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 48,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 48,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 70,
+"samples_non_conforming": 5,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 409,
+"samples_non_conforming": 41,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 409,
+"samples_non_conforming": 41,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 123,
+"samples_non_conforming": 7,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 388,
+"samples_non_conforming": 5,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Meghalaya",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 388,
+"samples_non_conforming": 22,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 17,
+"samples_non_conforming": 4,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 20,
+"samples_non_conforming": 2,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 124,
+"samples_non_conforming": 27,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 124,
+"samples_non_conforming": 27,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 124,
+"samples_non_conforming": 27,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 23,
+"samples_non_conforming": 2,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 23,
+"samples_non_conforming": 2,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 23,
+"samples_non_conforming": 2,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 140,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 140,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Mizoram",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 198,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 66,
+"samples_non_conforming": 21,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 83,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 187,
+"samples_non_conforming": 76,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 285,
+"samples_non_conforming": 42,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 202,
+"samples_non_conforming": 175,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 202,
+"samples_non_conforming": 175,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 202,
+"samples_non_conforming": 175,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 60,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 60,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 60,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 127,
+"samples_non_conforming": 14,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 109,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 109,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 138,
+"samples_non_conforming": 3,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 223,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Nagaland",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 238,
+"samples_non_conforming": 13,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 544,
+"samples_non_conforming": 112,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 211,
+"samples_non_conforming": 61,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 508,
+"samples_non_conforming": 75,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 327,
+"samples_non_conforming": 91,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 327,
+"samples_non_conforming": 91,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 327,
+"samples_non_conforming": 91,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1037,
+"samples_non_conforming": 272,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1037,
+"samples_non_conforming": 272,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1037,
+"samples_non_conforming": 272,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 1168,
+"samples_non_conforming": 260,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 1368,
+"samples_non_conforming": 367,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 1368,
+"samples_non_conforming": 367,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 2003,
+"samples_non_conforming": 252,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 2282,
+"samples_non_conforming": 273,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Odisha",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 1110,
+"samples_non_conforming": 61,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 4741,
+"samples_non_conforming": 319,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 1946,
+"samples_non_conforming": 39,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 827,
+"samples_non_conforming": 11,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 495,
+"samples_non_conforming": 32,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 2037,
+"samples_non_conforming": 39,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 2037,
+"samples_non_conforming": 39,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 2037,
+"samples_non_conforming": 39,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 5,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 5,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 5,
+"samples_non_conforming": 1,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 5,
+"samples_non_conforming": 2,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 0,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 31,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 173,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Puducherry",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 388,
+"samples_non_conforming": 84,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 5884,
+"samples_non_conforming": 771,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 7860,
+"samples_non_conforming": 1458,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 4054,
+"samples_non_conforming": 2240,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 11920,
+"samples_non_conforming": 3961,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 11920,
+"samples_non_conforming": 3961,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 11920,
+"samples_non_conforming": 3961,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 6721,
+"samples_non_conforming": 873,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 6721,
+"samples_non_conforming": 873,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 6721,
+"samples_non_conforming": 873,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 6768,
+"samples_non_conforming": 1059,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 8179,
+"samples_non_conforming": 1724,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 8179,
+"samples_non_conforming": 1724,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 6041,
+"samples_non_conforming": 929,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 4131,
+"samples_non_conforming": 748,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Punjab",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 7809,
+"samples_non_conforming": 1031,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 6375,
+"samples_non_conforming": 1160,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 3031,
+"samples_non_conforming": 747,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 4923,
+"samples_non_conforming": 1276,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 5760,
+"samples_non_conforming": 2147,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 5760,
+"samples_non_conforming": 2147,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 5760,
+"samples_non_conforming": 2147,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 7343,
+"samples_non_conforming": 2054,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 7343,
+"samples_non_conforming": 2054,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 7343,
+"samples_non_conforming": 2054,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 10386,
+"samples_non_conforming": 2891,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 13184,
+"samples_non_conforming": 3965,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 13184,
+"samples_non_conforming": 3965,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 18536,
+"samples_non_conforming": 3493,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 13840,
+"samples_non_conforming": 3788,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Rajasthan",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 17325,
+"samples_non_conforming": 4594,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 5,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 182,
+"samples_non_conforming": 17,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 182,
+"samples_non_conforming": 17,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 182,
+"samples_non_conforming": 17,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 32,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 32,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 32,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 66,
+"samples_non_conforming": 5,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 279,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 279,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 231,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 254,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Sikkim",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 418,
+"samples_non_conforming": 7,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 658,
+"samples_non_conforming": 261,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 2873,
+"samples_non_conforming": 1047,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 1783,
+"samples_non_conforming": 607,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 3022,
+"samples_non_conforming": 970,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 5730,
+"samples_non_conforming": 2601,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 5730,
+"samples_non_conforming": 2601,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 10766,
+"samples_non_conforming": 3443,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 10766,
+"samples_non_conforming": 3443,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 10766,
+"samples_non_conforming": 3443,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 16363,
+"samples_non_conforming": 3778,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 24188,
+"samples_non_conforming": 7924,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 24188,
+"samples_non_conforming": 7924,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 18146,
+"samples_non_conforming": 2237,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 18071,
+"samples_non_conforming": 2240,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tamil Nadu",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 44603,
+"samples_non_conforming": 3984,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 312,
+"samples_non_conforming": 32,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 1480,
+"samples_non_conforming": 330,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 1760,
+"samples_non_conforming": 168,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 1760,
+"samples_non_conforming": 168,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 894,
+"samples_non_conforming": 98,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 894,
+"samples_non_conforming": 98,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 894,
+"samples_non_conforming": 98,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 3077,
+"samples_non_conforming": 353,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 4809,
+"samples_non_conforming": 894,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 4809,
+"samples_non_conforming": 894,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 6156,
+"samples_non_conforming": 973,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 3347,
+"samples_non_conforming": 324,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Telangana",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 3576,
+"samples_non_conforming": 398,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 933,
+"samples_non_conforming": 2,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 814,
+"samples_non_conforming": 17,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 173,
+"samples_non_conforming": 12,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 192,
+"samples_non_conforming": 8,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 192,
+"samples_non_conforming": 8,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 17,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 17,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4933,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU4933.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 17,
+"samples_non_conforming": 6,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 5045,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1711/AU5045.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 31,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 31,
+"samples_non_conforming": 8,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 31,
+"samples_non_conforming": 8,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 87,
+"samples_non_conforming": 0,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 123,
+"samples_non_conforming": 5,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Tripura",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 304,
+"samples_non_conforming": 14,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 13554,
+"samples_non_conforming": 4275,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 9605,
+"samples_non_conforming": 4119,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 14833,
+"samples_non_conforming": 7189,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 13567,
+"samples_non_conforming": 5663,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 22583,
+"samples_non_conforming": 11817,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 22583,
+"samples_non_conforming": 11817,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 20613,
+"samples_non_conforming": 12479,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 21987,
+"samples_non_conforming": 13153,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 30140,
+"samples_non_conforming": 18108,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 30140,
+"samples_non_conforming": 18108,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 27750,
+"samples_non_conforming": 16183,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 30380,
+"samples_non_conforming": 16500,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttar Pradesh",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 39519,
+"samples_non_conforming": 20427,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2013-2014",
+"samples_analyzed": 851,
+"samples_non_conforming": 169,
+"non_conforming_basis": "adulterated_misbranded",
+"lok_sabha_no": 16,
+"source_question_no": 2242,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/9/AU2242.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 1356,
+"samples_non_conforming": 233,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 1073,
+"samples_non_conforming": 183,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 676,
+"samples_non_conforming": 119,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 755,
+"samples_non_conforming": 35,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 755,
+"samples_non_conforming": 35,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 905,
+"samples_non_conforming": 255,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 2511,
+"samples_non_conforming": 560,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 1839,
+"samples_non_conforming": 342,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 1839,
+"samples_non_conforming": 342,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 1998,
+"samples_non_conforming": 192,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 1509,
+"samples_non_conforming": 140,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "Uttarakhand",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 1937,
+"samples_non_conforming": 224,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2014-2015",
+"samples_analyzed": 120,
+"samples_non_conforming": 65,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2015-2016",
+"samples_analyzed": 154,
+"samples_non_conforming": 102,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2016-2017",
+"samples_analyzed": 190,
+"samples_non_conforming": 48,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 1708,
+"samples_non_conforming": 384,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 1058,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/173/AU1058.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2018-2019",
+"samples_analyzed": 1708,
+"samples_non_conforming": 384,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 4284,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/172/AU4284.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2020-2021",
+"samples_analyzed": 1067,
+"samples_non_conforming": 116,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2021-2022",
+"samples_analyzed": 2701,
+"samples_non_conforming": 207,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 6203,
+"samples_non_conforming": 334,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 17,
+"source_question_no": 2236,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1714/AU2236.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2022-2023",
+"samples_analyzed": 6203,
+"samples_non_conforming": 334,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2023-2024",
+"samples_analyzed": 5948,
+"samples_non_conforming": 414,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2024-2025",
+"samples_analyzed": 14502,
+"samples_non_conforming": 1217,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+},
+{
+"state": "West Bengal",
+"fiscal_year": "2025-2026",
+"samples_analyzed": 14737,
+"samples_non_conforming": 410,
+"non_conforming_basis": "non_conforming",
+"lok_sabha_no": 18,
+"source_question_no": 3270,
+"source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3270_ZR0scz.pdf?source=lsapps"
+}
+]
+}

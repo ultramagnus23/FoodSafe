@@ -129,6 +129,30 @@ class StateSamplingOut(ConfidenceFields):
     answered_date: Optional[str]
     source_url: str
 
+class StateForecastRow(BaseModel):
+    state: str
+    base_fy: str
+    target_fy: str
+    n_base: int
+    k_base: int
+    observed_rate_base: float
+    forecast_rate: float
+    interval_level: float
+    interval_low: float
+    interval_high: float
+    weight_on_own_history: float
+
+class StateForecastOut(ConfidenceFields):
+    status: str
+    model_version: str
+    base_fy: Optional[str] = None
+    target_fy: Optional[str] = None
+    national_rate_base: Optional[float] = None
+    n_states: int = 0
+    note: Optional[str] = None
+    caveat: Optional[str] = None
+    forecasts: list[StateForecastRow] = []
+
 class PesticideResidueOut(ConfidenceFields):
     commodity: str
     commodity_label: str
@@ -296,6 +320,38 @@ async def list_state_sampling(
                                  corroboration=r["corroboration"]))
         for r in rows
     ]
+
+_FORECAST_CACHE: dict = {"at": 0.0, "value": None}
+_FORECAST_TTL_S = 3600
+
+
+@meta_router.get("/state-forecast", response_model=StateForecastOut)
+async def state_forecast():
+    """Next fiscal year's expected share of sampled food found non-conforming, per State/UT, with an
+    80% interval. The occurrence layer of the prediction engine: models/state_forecast.py, fitted to the
+    real Lok Sabha figures behind /state-sampling and scored on earlier years (docs/PREDICTION_ENGINE.md).
+
+    This forecasts inspector-sampled non-conformity, not illness and not contamination of food as eaten.
+    Samples are targeted, and a state's rate partly reflects how it enforces. `status` is `no_data` or
+    `insufficient_history` (with a `note`) when the database cannot support a fit; nothing is invented."""
+    import time
+    now = time.time()
+    if _FORECAST_CACHE["value"] is not None and now - _FORECAST_CACHE["at"] < _FORECAST_TTL_S:
+        return _FORECAST_CACHE["value"]
+    from models.state_forecast import forecast_next
+    pool = get_pool()
+    async with pool.acquire() as conn:
+        rows = await conn.fetch(
+            """SELECT state, fiscal_year, samples_analyzed, samples_non_conforming, non_conforming_basis
+               FROM state_sampling_annual"""
+        )
+    res = forecast_next([dict(r) for r in rows])
+    res.pop("m", None)
+    res.pop("kappa", None)
+    res.pop("conflicting_cells_dropped", None)
+    out = StateForecastOut(**_conf(res, "loksabha_sampling"))
+    _FORECAST_CACHE.update(at=now, value=out)
+    return out
 
 @meta_router.get("/pesticide-residues", response_model=list[PesticideResidueOut])
 async def list_pesticide_residues(
