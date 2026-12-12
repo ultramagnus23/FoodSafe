@@ -1,0 +1,43 @@
+name: AGMARKNET ingest (self-hosted runner in India)
+
+# data.gov.in refuses GitHub-hosted runners (non-Indian IP ranges), so this one
+# source runs on a machine in India registered as a self-hosted runner with the
+# label "india". Until such a runner is online the job simply queues; the main
+# ingest no longer carries (or alerts on) this step.
+#
+# One-time setup on the Indian machine (any always-on Linux box or small VPS):
+#   Repo > Settings > Actions > Runners > New self-hosted runner, then
+#   ./config.sh --url https://github.com/<owner>/<repo> --token <token> --labels india
+#   sudo ./svc.sh install && sudo ./svc.sh start
+# It needs python3.12 (or let setup-python install it), outbound HTTPS to
+# api.data.gov.in and the Supabase pooler. Secrets stay in GitHub:
+#   DATABASE_URL (required), DATA_GOV_IN_KEY (optional, raises the rate limit).
+#
+# AGMARKNET is reference geography (districts, commodities), not contamination data.
+
+on:
+  schedule:
+    - cron: "30 6 * * *"   # daily 12:00 IST, after the main ingest
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "records to fetch"
+        default: "1000"
+
+jobs:
+  agmarknet:
+    runs-on: [self-hosted, india]
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet psycopg2-binary
+      - name: Ingest AGMARKNET districts/commodities (data.gov.in)
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATA_GOV_IN_KEY: ${{ secrets.DATA_GOV_IN_KEY }}
+        run: python -m pipeline.run_and_log agmarknet --limit "${{ github.event.inputs.limit || '1000' }}"
