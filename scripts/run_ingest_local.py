@@ -59,6 +59,10 @@ STEPS = [
 # from an Indian connection if you want it locally.
 
 
+# first-ever listing of every RASFF origin reads ~330 pages; later runs stop after two known pages
+SLOW_STEPS = {"rasff_global": 3600, "fssai_annual_report": 1200}
+
+
 def run_step(step, full: bool, timeout: int) -> tuple[str, float, str]:
     sid, args, sched_limit, quick_limit, _hard, _browser = step
     cmd = [sys.executable, *args]
@@ -114,7 +118,7 @@ def main() -> int:
             results.append((sid, "skipped", 0.0, "needs a headless browser (--skip-browser)"))
             continue
         print(f"-> {sid} ...", flush=True)
-        status, secs, note = run_step(step, args.full, args.timeout)
+        status, secs, note = run_step(step, args.full, max(args.timeout, SLOW_STEPS.get(sid, 0)))
         results.append((sid, status, secs, note))
         print(f"   {status} in {secs:.0f}s {note}", flush=True)
         if status in ("FAILED", "TIMEOUT") and hard:

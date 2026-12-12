@@ -25,7 +25,7 @@ on Windows). The cloud database is not required: `scripts/local_db.py` keeps a p
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install pytest rapidfuzz psycopg2-binary numpy scipy networkx boto3 pytesseract click Pillow pdf2image beautifulsoup4 dateparser python-dotenv pdfplumber pydantic fastapi httpx asyncpg PyJWT bcrypt email-validator uvicorn scikit-learn certifi spacy
+.venv\Scripts\python.exe -m pip install pytest rapidfuzz psycopg2-binary numpy scipy networkx boto3 pytesseract click Pillow pdf2image beautifulsoup4 lxml dateparser python-dotenv pdfplumber pydantic fastapi httpx asyncpg PyJWT bcrypt email-validator uvicorn scikit-learn certifi spacy
 .venv\Scripts\python.exe -m pytest tests/ -q                          # 600+ tests, no database needed
 .venv\Scripts\python.exe -m scripts.local_db up                       # create, start and migrate the local database
 $env:DATABASE_URL = (.venv\Scripts\python.exe -m scripts.local_db url) # wins over the DATABASE_URL in .env
