@@ -70,6 +70,9 @@ read. The paper built on this platform is scoped in `docs/RESEARCH_PLAN.md`.
   published incidences for India exactly. It has no Indian inputs yet: assembling them is the
   paper's core work (`docs/RESEARCH_PLAN.md`). It replaces the July 2026 district engine
   (`models/disease_burden.py`), whose seeded aflatoxin slope factors are unverified.
+* **State burden layer** (`models/burden_state.py`). Runs the engine per state with a plausibility bound
+  (attributable cases below observed liver-cancer cases), a consistency check against published ranges,
+  and a sensitivity ranking. Design: `docs/PREDICTION_ENGINE.md`.
 * **State sampling backtest.** Last year's non-conforming rate predicts the next far
   better than the national rate, but no model beat persistence
   (`docs/BACKTEST_SAMPLING.md`).

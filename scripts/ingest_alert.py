@@ -58,6 +58,7 @@ FRIENDLY = {
     "europepmc_evidence": "Europe PMC evidence",
     "aggregation": "Risk-score aggregation",
     "disease_burden": "Disease-burden estimates",
+    "rasff_burden": "Disease scenarios from measured RASFF values",
     "notifications": "Alert-subscription notifications",
     "standards_fssai": "India FSSAI legal limits (CTR compendium)",
     "standards_eu": "EU pesticide MRLs / approval status",

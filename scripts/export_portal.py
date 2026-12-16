@@ -148,6 +148,8 @@ def export(conn, out: Path) -> dict:
     files["nutrition"] = rollback_safe(lambda: _nutrition(conn), {})
     files["states"] = rollback_safe(lambda: _states(conn), [])
     files["sources"] = rollback_safe(lambda: _sources(conn), [])
+    files["state_forecast"] = rollback_safe(lambda: _state_forecast(conn), {"status": "no_data", "forecasts": []})
+    files["engine"] = rollback_safe(lambda: _engine(conn), {})
 
     meta = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "files": {k: (len(v) if isinstance(v, (list, dict)) else None) for k, v in files.items()}}
@@ -252,6 +254,29 @@ def _states(conn) -> list[dict]:
         SELECT state, json_agg(json_build_array(fiscal_year, samples_analyzed, samples_non_conforming)
                                ORDER BY fiscal_year) AS series
         FROM s GROUP BY state ORDER BY state""")
+
+
+def _state_forecast(conn) -> dict:
+    """Occurrence forecast (models/state_forecast.py) from the same rows /v1/meta/state-sampling serves,
+    plus how well the same method did on earlier years (calibration)."""
+    from models import state_forecast as SF
+    rows = q(conn, """SELECT state, fiscal_year, samples_analyzed, samples_non_conforming, non_conforming_basis
+                      FROM state_sampling_annual""")
+    res = SF.forecast_next(rows)
+    res = {k: v for k, v in res.items() if k not in ("m", "kappa")}
+    cal = SF.calibration(rows)
+    res["calibration"] = {"pairs_scored": cal["pairs_scored"], "years_scored": cal["years_scored"],
+                          "levels": cal["levels"]}
+    return SF._json_safe(res)
+
+
+def _engine(conn) -> dict:
+    """Counts that say what the burden engine has to work with right now."""
+    return one(conn, """SELECT
+        (SELECT COUNT(*) FROM rasff_hazards WHERE result_qualifier = '=' AND result_value > 0
+            AND result_unit IN ('mg/kg','ug/kg')) AS measured_values,
+        (SELECT COUNT(*) FROM rasff_burden_estimates) AS scenarios,
+        (SELECT COUNT(*) FROM state_sampling_annual WHERE non_conforming_basis = 'non_conforming') AS state_year_rows""")
 
 
 ROW_COUNTS = {   # same definitions as /v1/meta/sources (api/other_routes.SOURCE_ROW_COUNTS), without importing the API
