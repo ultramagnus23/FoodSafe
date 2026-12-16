@@ -148,7 +148,7 @@ class DiseaseBurdenEstimator:
             contamination_ppb=mean_ppb, commodity_id=commodity_id, state=state, consumer_type="mean"
         )
         exposure_p95 = self.exposure.estimate(
-            contamination_ppb=float(np.percentile(values, 95)) if n > 1 else mean_ppb,
+            contamination_ppb=float(np.percentile(values, 95)) if values.size > 1 else mean_ppb,
             commodity_id=commodity_id, state=state, consumer_type="p95",
         )
 
@@ -417,6 +417,10 @@ def main():
     print("\n=== DISEASE BURDEN SUMMARY ===")
     for k, v in summary.items():
         print(f"  {k}: {v}")
+    if summary.get("errors"):
+        # Estimates for every healthy combo were already committed; a non-zero exit
+        # keeps the scheduled-ingest alert (scripts/ingest_alert.py) firing.
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
